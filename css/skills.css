@@ -49,3 +49,7 @@
 .development-skills h3 {
     margin-bottom: 15px;
 }
+
+.development-skills {
+    align-self: start;
+}
